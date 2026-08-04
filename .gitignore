@@ -1,0 +1,13 @@
+node_modules/
+build/
+.wrangler/
+dist/
+.dev.vars
+*.local
+.env
+.bun/install/cache/
+.EasyOCR/
+.cache/
+.ipynb_checkpoints/
+*.log
+coverage/
